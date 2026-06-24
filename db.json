@@ -1,0 +1,16 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Sabon Lhajra HTTP",
+      "category": "Netoyage",
+      "price": 14
+    },
+    {
+      "id": 2,
+      "name": "T-shirt HTTP",
+      "category": "Vetements",
+      "price": 10
+    }
+  ]
+}
